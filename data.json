@@ -3,21 +3,21 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Individual Innovativeness, General Attitudes Toward Artificial Intelligence, and Perceptions of an AI-Equipped Robotic Nursing Support System Among Intensive Care Nurses: An Analytical Cross-Sectional Study.",
-    "source": "Healthcare (Basel, Switzerland)",
-    "date": "2026-Nov",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43089161/",
-    "summary": "To examine individual innovativeness and general attitudes toward artificial intelligence (AI), together with perceptions of a specific AI-equipped robotic nursing support system, among intensive care nurses with direct workplace exposure to the system...."
+    "title": "Profiles and candidate educational targets of large language model dependence among Chinese nursing students: a cross-sectional study.",
+    "source": "BMC nursing",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120475/",
+    "summary": "Large language model (LLM) are increasingly applied in nursing education, yet the manifestations of LLM dependence remain unclear. This study aimed to explore the status, response characteristics, and candidate educational targets of LLM dependence among nursing students...."
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Knowledge and attitudes of registered nurses towards artificial intelligence at a national hospital in Antigua.",
-    "source": "BMC nursing",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43086843/",
-    "summary": "Artificial intelligence (AI) is transforming healthcare delivery. Limited evidence exists regarding nurses' knowledge and attitudes towards AI in the English-speaking Caribbean. We assessed the knowledge, attitudes and perceived competency requirements in AI among registered nurses at a national hos..."
+    "title": "Construction of evaluation framework for artificial intelligence literacy of undergraduate nursing students: A Delphi study.",
+    "source": "Applied nursing research : ANR",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119512/",
+    "summary": "To construct a scientifically robust evaluation framework for artificial intelligence (AI) literacy among undergraduate nursing students, to support capability assessment and educational improvement...."
   },
   {
     "id": 3,
@@ -38,5 +38,15 @@
     "date": "2026-Nov",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42976289/",
     "summary": "Large language models (LLMs) are increasingly used to generate case-based materials for health professions education (HPE). Previous reviews have examined broad applications in HPE or focused on clinical cases, but none have comprehensively synthesized the generation and evaluation of diverse case-b..."
+  },
+  {
+    "id": 5,
+    "category": "policy",
+    "tag": "정책·기관",
+    "title": "제목 없음",
+    "source": "Google Alerts",
+    "date": "2026-12-02",
+    "url": "",
+    "summary": ""
   }
 ]
