@@ -21,11 +21,31 @@
   },
   {
     "id": 3,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "SentiAgent: An agentic LLM framework for context-aware and explainable sentiment analysis.",
+    "source": "MethodsX",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42861221/",
+    "summary": "Sentiment analysis has become a fundamental task in Natural Language Processing (NLP) due to the rapid growth of user-generated content across social media, e-commerce, healthcare, education, and customer feedback platforms. Despite the success of transformer-based models and Large Language Models (..."
+  },
+  {
+    "id": 4,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Improving Medical Diagnostics with Vision-Language Models: Convex Hull-Based Uncertainty Analysis.",
+    "source": "Journal of imaging informatics in medicine",
+    "date": "2026-Jul",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42527789/",
+    "summary": "In recent years, vision-language models (VLMs) have been applied to various fields, including healthcare, education, finance, and manufacturing, with remarkable performance. However, concerns remain regarding VLMs' consistency and uncertainty, particularly in critical applications such as healthcare..."
+  },
+  {
+    "id": 5,
     "category": "university",
     "tag": "대학교육 혁신",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "url": "",
     "summary": ""
   }
