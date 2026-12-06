@@ -3,6 +3,16 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
+    "title": "ChatGPT use, perceived usefulness, and self-reported clinical reasoning among undergraduate nursing students in Uganda: a cross-sectional study.",
+    "source": "BMC medical education",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140106/",
+    "summary": "Generative artificial intelligence is increasingly used in health-professions education, yet multi-university evidence from African nursing programmes remains limited. This study examined patterns of ChatGPT use, perceived usefulness, and their associations with self-reported clinical reasoning amon..."
+  },
+  {
+    "id": 2,
+    "category": "nursing",
+    "tag": "간호교육 AI",
     "title": "Artificial intelligence-related patient safety risks in nursing practice: a scoping review.",
     "source": "BMC nursing",
     "date": "2026-Sep",
@@ -10,42 +20,12 @@
     "summary": "Artificial intelligence (AI) is increasingly being used in nursing practice, including care planning, assessment, documentation, handover, and patient education. These tools may support nurses, but patient safety risks in nursing workflows have not been clearly mapped...."
   },
   {
-    "id": 2,
-    "category": "nursing",
-    "tag": "간호교육 AI",
-    "title": "Profiles and candidate educational targets of large language model dependence among Chinese nursing students: a cross-sectional study.",
-    "source": "BMC nursing",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120475/",
-    "summary": "Large language model (LLM) are increasingly applied in nursing education, yet the manifestations of LLM dependence remain unclear. This study aimed to explore the status, response characteristics, and candidate educational targets of LLM dependence among nursing students...."
-  },
-  {
     "id": 3,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "SentiAgent: An agentic LLM framework for context-aware and explainable sentiment analysis.",
-    "source": "MethodsX",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42861221/",
-    "summary": "Sentiment analysis has become a fundamental task in Natural Language Processing (NLP) due to the rapid growth of user-generated content across social media, e-commerce, healthcare, education, and customer feedback platforms. Despite the success of transformer-based models and Large Language Models (..."
-  },
-  {
-    "id": 4,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "Improving Medical Diagnostics with Vision-Language Models: Convex Hull-Based Uncertainty Analysis.",
-    "source": "Journal of imaging informatics in medicine",
-    "date": "2026-Jul",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42527789/",
-    "summary": "In recent years, vision-language models (VLMs) have been applied to various fields, including healthcare, education, finance, and manufacturing, with remarkable performance. However, concerns remain regarding VLMs' consistency and uncertainty, particularly in critical applications such as healthcare..."
-  },
-  {
-    "id": 5,
     "category": "university",
     "tag": "대학교육 혁신",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "",
     "summary": ""
   }
