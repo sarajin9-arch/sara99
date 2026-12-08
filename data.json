@@ -3,6 +3,16 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
+    "title": "Who Watches Through the Student's Eyes? Problematising AI-Powered Smart Glasses and the Politics of Visibility in Nursing Education.",
+    "source": "Nursing inquiry",
+    "date": "2027-Jan",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147901/",
+    "summary": "Artificial intelligence-powered smart glasses integrate recording, connectivity, information retrieval and computational interpretation into an unobtrusive wearable interface. In nursing education, their potential use is framed as pedagogical innovation or a threat to academic integrity. Both frames..."
+  },
+  {
+    "id": 2,
+    "category": "nursing",
+    "tag": "간호교육 AI",
     "title": "Best Practices in Using Artificial Intelligence in Scholarly Writing for Nursing Professionals and Students.",
     "source": "Journal of pediatric health care : official publication of National Association of Pediatric Nurse Associates & Practitioners",
     "date": "2026-Dec",
@@ -10,22 +20,12 @@
     "summary": "Artificial intelligence (AI) is increasingly integrated into nursing education, research, and scholarly writing. AI tools can improve efficiency in literature searching, scholarly writing, and research processes; however, their use raises concerns regarding academic integrity, ethical implications, ..."
   },
   {
-    "id": 2,
-    "category": "nursing",
-    "tag": "간호교육 AI",
-    "title": "ChatGPT use, perceived usefulness, and self-reported clinical reasoning among undergraduate nursing students in Uganda: a cross-sectional study.",
-    "source": "BMC medical education",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43140106/",
-    "summary": "Generative artificial intelligence is increasingly used in health-professions education, yet multi-university evidence from African nursing programmes remains limited. This study examined patterns of ChatGPT use, perceived usefulness, and their associations with self-reported clinical reasoning amon..."
-  },
-  {
     "id": 3,
     "category": "university",
     "tag": "대학교육 혁신",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "url": "",
     "summary": ""
   }
