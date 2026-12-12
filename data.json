@@ -3,30 +3,40 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Artificial Intelligence Literacy and Educational Impact among Iraqi Nursing Students: A Cross-Sectional Survey.",
-    "source": "F1000Research",
-    "date": "2026-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43168554/",
-    "summary": "This study aimed to explore nursing students' artificial intelligence literacy in terms of knowledge, attitudes, and practices and its impact on their educational input in Iraq...."
+    "title": "Nursing education should turn positive views of AI into ethical and supervised practice.",
+    "source": "Evidence-based nursing",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172909/",
+    "summary": ""
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "GenAI-GUIDE: a mixed-methods feasibility study of metacognitively guided generative AI in evidence-based nursing education.",
-    "source": "BMC nursing",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43167675/",
-    "summary": "The rapid adoption of generative artificial intelligence (GenAI) in nursing education has outpaced guidance on how students should monitor, regulate, and justify its use in evidence-based nursing (EBN) learning. This study developed GenAI-GUIDE as a course-embedded teaching module to support student..."
+    "title": "A National Study on Generative AI in Nursing Education: Perceptions of Students and Educators.",
+    "source": "Nursing education perspectives",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170376/",
+    "summary": "The study's purposes were to describe and compare perspectives of students and nurse educators on the use of generative artificial intelligence (GAI) in nursing education...."
   },
   {
     "id": 3,
-    "category": "policy",
-    "tag": "정책·기관",
-    "title": "제목 없음",
-    "source": "Google Alerts",
-    "date": "2026-12-11",
-    "url": "",
-    "summary": ""
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Toward a context-specific ethical framework for artificial intelligence in medical education: a critical narrative review informed by a systematic literature search.",
+    "source": "BMC medical education",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079477/",
+    "summary": "Artificial intelligence (AI) is increasingly integrated into medical education, offering transformative opportunities for admissions, teaching, assessment, and curriculum design. However, the rapid adoption of AI introduces complex ethical challenges including transparency, fairness, accountability,..."
+  },
+  {
+    "id": 4,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Generation of Case-Based Materials Using Large Language Models in Health Professions Education: Scoping Review.",
+    "source": "JMIR medical education",
+    "date": "2026-Nov",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42976289/",
+    "summary": "Large language models (LLMs) are increasingly used to generate case-based materials for health professions education (HPE). Previous reviews have examined broad applications in HPE or focused on clinical cases, but none have comprehensively synthesized the generation and evaluation of diverse case-b..."
   }
 ]
