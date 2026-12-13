@@ -21,22 +21,12 @@
   },
   {
     "id": 3,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "Toward a context-specific ethical framework for artificial intelligence in medical education: a critical narrative review informed by a systematic literature search.",
-    "source": "BMC medical education",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43079477/",
-    "summary": "Artificial intelligence (AI) is increasingly integrated into medical education, offering transformative opportunities for admissions, teaching, assessment, and curriculum design. However, the rapid adoption of AI introduces complex ethical challenges including transparency, fairness, accountability,..."
-  },
-  {
-    "id": 4,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "Generation of Case-Based Materials Using Large Language Models in Health Professions Education: Scoping Review.",
-    "source": "JMIR medical education",
-    "date": "2026-Nov",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42976289/",
-    "summary": "Large language models (LLMs) are increasingly used to generate case-based materials for health professions education (HPE). Previous reviews have examined broad applications in HPE or focused on clinical cases, but none have comprehensively synthesized the generation and evaluation of diverse case-b..."
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "제목 없음",
+    "source": "Google Alerts",
+    "date": "2026-12-13",
+    "url": "",
+    "summary": ""
   }
 ]
