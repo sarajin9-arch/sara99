@@ -3,29 +3,49 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Medical artificial intelligence readiness among clinical nurses in China: a multicenter cross-sectional study of status and influencing factors.",
-    "source": "Frontiers in medicine",
-    "date": "2026-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43189383/",
-    "summary": "The rapid development of generative artificial intelligence (AI) is reshaping healthcare and nursing. AI readiness reflects nurses' ability to adapt to intelligent transformation, yet large-scale multi-center data on Chinese clinical nurses based on validated scales are scarce...."
+    "title": "Kids' AVM-CareCompanion: development and preliminary evaluation of an AI chatbot for caregivers of children with extracranial arteriovenous malformations.",
+    "source": "Journal of pediatric nursing",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192213/",
+    "summary": "To develop and preliminarily evaluate an artificial intelligence (AI)-assisted chatbot supporting caregivers of children with extracranial arteriovenous malformations...."
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Nursing students' and faculty experiences with artificial intelligence in education: a qualitative study using the technology acceptance model.",
-    "source": "BMC nursing",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43188202/",
-    "summary": "The integration of artificial intelligence (AI) in healthcare and education underscores the need to understand the experiences of nursing students and faculty. Qualitative perspectives from these groups remain limited despite AI's growing use in nursing education...."
+    "title": "The Paradox of Invisible Care: Essential for Holistic Care, Costly for Nurses: A Meta-Synthesis.",
+    "source": "International nursing review",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191362/",
+    "summary": "This study aims to integrate qualitative evidence on nurses' experiences of invisible care...."
   },
   {
     "id": 3,
-    "category": "university",
-    "tag": "대학교육 혁신",
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Artificial Intelligence in Pharmacology Education: Current Applications, Evidence, Challenges, and Future Directions - A Narrative Review.",
+    "source": "Annals of African medicine",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187512/",
+    "summary": "Pharmacology education requires students to connect drug mechanisms with safe therapeutic decisions. This task is difficult because drug information changes quickly and learners differ in prior knowledge, pace, and clinical reasoning. Artificial intelligence (AI) may support teaching through adaptiv..."
+  },
+  {
+    "id": 4,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "From theory to practice: A scoping review of interprofessional patient safety education in health professions education.",
+    "source": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180315/",
+    "summary": "Interprofessional patient safety education (IP-PSE) is increasingly promoted to strengthen teamwork, communication, and error management, yet its design, implementation, and evaluation remain inconsistent across health professions education contexts. This scoping review aimed to synthesize current p..."
+  },
+  {
+    "id": 5,
+    "category": "policy",
+    "tag": "정책·기관",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "url": "",
     "summary": ""
   }
