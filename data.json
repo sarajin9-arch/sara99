@@ -3,50 +3,20 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Kids' AVM-CareCompanion: development and preliminary evaluation of an AI chatbot for caregivers of children with extracranial arteriovenous malformations.",
-    "source": "Journal of pediatric nursing",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43192213/",
-    "summary": "To develop and preliminarily evaluate an artificial intelligence (AI)-assisted chatbot supporting caregivers of children with extracranial arteriovenous malformations...."
+    "title": "Conversational AI for Nursing Education and Selected Clinical Tasks: A Systematic Review of Applications, Outcomes, and Methodological Quality.",
+    "source": "Journal of multidisciplinary healthcare",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43195339/",
+    "summary": "Conversational artificial intelligence (AI), particularly large language models, is increasingly explored in nursing education and clinical practice. However, evidence remains heterogeneous. This review synthesized applications and reported outcomes of conversational AI in nursing education and sele..."
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "The Paradox of Invisible Care: Essential for Holistic Care, Costly for Nurses: A Meta-Synthesis.",
-    "source": "International nursing review",
+    "title": "Nursing Students' Artificial Intelligence Literacy Levels and Experiences Following Instructor-Guided ChatGPT In-Class Activities: A Mixed-Method Study.",
+    "source": "Nursing open",
     "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43191362/",
-    "summary": "This study aims to integrate qualitative evidence on nurses' experiences of invisible care...."
-  },
-  {
-    "id": 3,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "Artificial Intelligence in Pharmacology Education: Current Applications, Evidence, Challenges, and Future Directions - A Narrative Review.",
-    "source": "Annals of African medicine",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43187512/",
-    "summary": "Pharmacology education requires students to connect drug mechanisms with safe therapeutic decisions. This task is difficult because drug information changes quickly and learners differ in prior knowledge, pace, and clinical reasoning. Artificial intelligence (AI) may support teaching through adaptiv..."
-  },
-  {
-    "id": 4,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "From theory to practice: A scoping review of interprofessional patient safety education in health professions education.",
-    "source": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
-    "date": "2026-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43180315/",
-    "summary": "Interprofessional patient safety education (IP-PSE) is increasingly promoted to strengthen teamwork, communication, and error management, yet its design, implementation, and evaluation remain inconsistent across health professions education contexts. This scoping review aimed to synthesize current p..."
-  },
-  {
-    "id": 5,
-    "category": "policy",
-    "tag": "정책·기관",
-    "title": "제목 없음",
-    "source": "Google Alerts",
-    "date": "2026-12-16",
-    "url": "",
-    "summary": ""
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194607/",
+    "summary": "To examine artificial intelligence literacy levels of sophomore nursing students following instructor-guided in-class ChatGPT activities and to explore their opinions/experiences about these activities...."
   }
 ]
