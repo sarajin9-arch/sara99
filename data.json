@@ -23,20 +23,30 @@
     "id": 3,
     "category": "paper",
     "tag": "학술논문",
-    "title": "SentiAgent: An agentic LLM framework for context-aware and explainable sentiment analysis.",
-    "source": "MethodsX",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42861221/",
-    "summary": "Sentiment analysis has become a fundamental task in Natural Language Processing (NLP) due to the rapid growth of user-generated content across social media, e-commerce, healthcare, education, and customer feedback platforms. Despite the success of transformer-based models and Large Language Models (..."
+    "title": "ChatGPT in medical education: usage, perceptions, and the role of AI literacy among healthcare profession students.",
+    "source": "BMC medical education",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188169/",
+    "summary": "ChatGPT is a large language model using generative artificial intelligence (AI) technology to generate human-like, context-aware responses. While the role of AI in education has been well studied, ChatGPT remains a fresh frontier, especially in the UAE, where its usage among medical students is unex..."
   },
   {
     "id": 4,
     "category": "paper",
     "tag": "학술논문",
-    "title": "Improving Medical Diagnostics with Vision-Language Models: Convex Hull-Based Uncertainty Analysis.",
-    "source": "Journal of imaging informatics in medicine",
-    "date": "2026-Jul",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42527789/",
-    "summary": "In recent years, vision-language models (VLMs) have been applied to various fields, including healthcare, education, finance, and manufacturing, with remarkable performance. However, concerns remain regarding VLMs' consistency and uncertainty, particularly in critical applications such as healthcare..."
+    "title": "Artificial Intelligence in Pharmacology Education: Current Applications, Evidence, Challenges, and Future Directions - A Narrative Review.",
+    "source": "Annals of African medicine",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187512/",
+    "summary": "Pharmacology education requires students to connect drug mechanisms with safe therapeutic decisions. This task is difficult because drug information changes quickly and learners differ in prior knowledge, pace, and clinical reasoning. Artificial intelligence (AI) may support teaching through adaptiv..."
+  },
+  {
+    "id": 5,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "제목 없음",
+    "source": "Google Alerts",
+    "date": "2026-12-19",
+    "url": "",
+    "summary": ""
   }
 ]
