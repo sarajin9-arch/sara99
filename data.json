@@ -3,49 +3,29 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Conversational AI for Nursing Education and Selected Clinical Tasks: A Systematic Review of Applications, Outcomes, and Methodological Quality.",
-    "source": "Journal of multidisciplinary healthcare",
-    "date": "2026-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43195339/",
-    "summary": "Conversational artificial intelligence (AI), particularly large language models, is increasingly explored in nursing education and clinical practice. However, evidence remains heterogeneous. This review synthesized applications and reported outcomes of conversational AI in nursing education and sele..."
+    "title": "Professional transition experiences of nursing interns in Saudi Arabia: a hermeneutic phenomenological study.",
+    "source": "BMC nursing",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212581/",
+    "summary": "The internship year is the main bridge between theory and practice in nursing education in Saudi Arabia. However, the experiences of interns during this period remain understudied, particularly in relation to their professional identity and emotional well-being. This study aimed to explore and make ..."
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Nursing Students' Artificial Intelligence Literacy Levels and Experiences Following Instructor-Guided ChatGPT In-Class Activities: A Mixed-Method Study.",
-    "source": "Nursing open",
+    "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
+    "source": "Nurse education today",
     "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43194607/",
-    "summary": "To examine artificial intelligence literacy levels of sophomore nursing students following instructor-guided in-class ChatGPT activities and to explore their opinions/experiences about these activities...."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211418/",
+    "summary": "This systematic review and meta-analysis aimed to synthesize evidence on the effectiveness of generative artificial intelligence (GenAI) interventions on nursing students' learning outcomes, specifically focusing on knowledge acquisition, skill-related outcomes, and confidence-related outcomes and s..."
   },
   {
     "id": 3,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "ChatGPT in medical education: usage, perceptions, and the role of AI literacy among healthcare profession students.",
-    "source": "BMC medical education",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43188169/",
-    "summary": "ChatGPT is a large language model using generative artificial intelligence (AI) technology to generate human-like, context-aware responses. While the role of AI in education has been well studied, ChatGPT remains a fresh frontier, especially in the UAE, where its usage among medical students is unex..."
-  },
-  {
-    "id": 4,
-    "category": "paper",
-    "tag": "학술논문",
-    "title": "Artificial Intelligence in Pharmacology Education: Current Applications, Evidence, Challenges, and Future Directions - A Narrative Review.",
-    "source": "Annals of African medicine",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43187512/",
-    "summary": "Pharmacology education requires students to connect drug mechanisms with safe therapeutic decisions. This task is difficult because drug information changes quickly and learners differ in prior knowledge, pace, and clinical reasoning. Artificial intelligence (AI) may support teaching through adaptiv..."
-  },
-  {
-    "id": 5,
-    "category": "university",
-    "tag": "대학교육 혁신",
+    "category": "policy",
+    "tag": "정책·기관",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "url": "",
     "summary": ""
   }
