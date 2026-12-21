@@ -3,6 +3,16 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
+    "title": "Academic stress, impulsivity, and loneliness in ChatGPT reliance among nursing students: A cross-sectional multigroup SEM study.",
+    "source": "Nurse education today",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216455/",
+    "summary": "This study examined the interplay among impulsive sensation seeking, academic stress, loneliness, and ChatGPT reliance among nursing students, and explored gender-specific pathways using multigroup structural equation modeling (SEM)...."
+  },
+  {
+    "id": 2,
+    "category": "nursing",
+    "tag": "간호교육 AI",
     "title": "Professional transition experiences of nursing interns in Saudi Arabia: a hermeneutic phenomenological study.",
     "source": "BMC nursing",
     "date": "2026-Dec",
@@ -10,22 +20,32 @@
     "summary": "The internship year is the main bridge between theory and practice in nursing education in Saudi Arabia. However, the experiences of interns during this period remain understudied, particularly in relation to their professional identity and emotional well-being. This study aimed to explore and make ..."
   },
   {
-    "id": 2,
-    "category": "nursing",
-    "tag": "간호교육 AI",
-    "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
-    "source": "Nurse education today",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211418/",
-    "summary": "This systematic review and meta-analysis aimed to synthesize evidence on the effectiveness of generative artificial intelligence (GenAI) interventions on nursing students' learning outcomes, specifically focusing on knowledge acquisition, skill-related outcomes, and confidence-related outcomes and s..."
+    "id": 3,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "AI-Enhanced Virtual Simulation as an Adjunct to Skills Laboratory and Clinical Training in Radiography Education: A Commentary from Somalia and Other Resource-Constrained Settin.",
+    "source": "Advances in medical education and practice",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829668/",
+    "summary": "Radiography education requires repeated practice in positioning, exposure selection, image evaluation, communication, and radiation protection. Virtual simulation can provide safe rehearsal before clinical exposure, but virtual reality, conventional digital simulation, and artificial intelligence (A..."
   },
   {
-    "id": 3,
+    "id": 4,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "Innovations in dementia education in health sciences: curriculum design and partnerships across three countries.",
+    "source": "Gerontology & geriatrics education",
+    "date": "2026-Aug",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42661145/",
+    "summary": "As dementia prevalence rises globally, health sciences education must evolve to prepare future professionals across disciplines to provide person-centered care. This brief report provides a descriptive summary of dementia education initiatives presented during a 2025 Universitas 21 Health Sciences G..."
+  },
+  {
+    "id": 5,
     "category": "policy",
     "tag": "정책·기관",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "url": "",
     "summary": ""
   }
