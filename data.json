@@ -21,11 +21,51 @@
   },
   {
     "id": 3,
-    "category": "university",
-    "tag": "대학교육 혁신",
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Performance of artificial intelligence chatbots in restorative dentistry: a comparative analysis of clinical and theoretical specialty examination questions.",
+    "source": "BMC oral health",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43224341/",
+    "summary": "Large language model (LLM)-based artificial intelligence (AI) systems are used in healthcare education, but their performance on specialty-level restorative dentistry questions remains unclear. This study aimed to compare the performance of six AI systems on Restorative Dentistry questions from the ..."
+  },
+  {
+    "id": 4,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Performance of AI chatbots in root resorption-related questions: Effects of model, language, and question type.",
+    "source": "Digital health",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217220/",
+    "summary": "Large language models (LLMs) are increasingly used in healthcare education and clinical practice; however, their performance in endodontics across different languages and question formats remains unclear. This study aimed to compare the accuracy and response consistency of five LLM-based chatbots in..."
+  },
+  {
+    "id": 5,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "Knowledge, Attitudes, and Practices Regarding Artificial Intelligence Among Healthcare Professionals at a North Indian Tertiary Care Teaching Hospital: A Cross-Sectional Survey.",
+    "source": "Cureus",
+    "date": "2026-Nov",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214470/",
+    "summary": "Artificial intelligence (AI) is increasingly being incorporated into clinical care, medical research, and health professions education. Acceptance by practicing clinicians and trainees is a prerequisite for its safe and effective adoption, yet data from Indian teaching hospitals remain limited. This..."
+  },
+  {
+    "id": 6,
+    "category": "paper",
+    "tag": "학술논문",
+    "title": "ChatGPT in medical education: usage, perceptions, and the role of AI literacy among healthcare profession students.",
+    "source": "BMC medical education",
+    "date": "2026-Sep",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188169/",
+    "summary": "ChatGPT is a large language model using generative artificial intelligence (AI) technology to generate human-like, context-aware responses. While the role of AI in education has been well studied, ChatGPT remains a fresh frontier, especially in the UAE, where its usage among medical students is unex..."
+  },
+  {
+    "id": 7,
+    "category": "policy",
+    "tag": "정책·기관",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "url": "",
     "summary": ""
   }
