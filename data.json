@@ -3,49 +3,49 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Development and structural validation of the Artificial Intelligence Competency Scale for Nurse Educators (AI-CSNE): a three-domain measure of perceived AI competency.",
-    "source": "BMC nursing",
-    "date": "2026-Oct",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43229132/",
-    "summary": "The rapid integration of artificial intelligence (AI) into healthcare and nursing education has created new competency requirements for nurse educators. Despite this growing demand, there is a notable lack of rigorously developed and psychometrically validated instruments specifically designed to as..."
+    "title": "Artificial Intelligence Integration in Nursing Education: Perceived Barriers Among Nurse Educators and Nursing Students at a Public Nursing Higher Education Institution in Gauteng, South Africa.",
+    "source": "Nursing reports (Pavia, Italy)",
+    "date": "2026-Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239243/",
+    "summary": ""
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Is dependence on artificial intelligence associated with nursing practice readiness among final-year nursing students? A cross-sectional study in Turkey.",
-    "source": "BMJ open",
+    "title": "Measuring Therapeutic Communication in Undergraduate Nursing Students: A Scoping Review of Assessment Instruments.",
+    "source": "Nurse educator",
     "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43228426/",
-    "summary": "To examine the association between dependence on artificial intelligence (AI) and nursing practice readiness among final-year undergraduate nursing students...."
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237384/",
+    "summary": "Therapeutic communication (TC) is essential to patient-centered nursing care, yet methods used to assess TC competency in undergraduate nursing students remain inconsistent and often subjective...."
   },
   {
     "id": 3,
     "category": "paper",
     "tag": "학술논문",
-    "title": "Performance of artificial intelligence chatbots in restorative dentistry: a comparative analysis of clinical and theoretical specialty examination questions.",
+    "title": "Comparative accuracy of large language models in restorative and endodontic dentistry multiple-choice questions: implications for dental education.",
     "source": "BMC oral health",
-    "date": "2026-Sep",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43224341/",
-    "summary": "Large language model (LLM)-based artificial intelligence (AI) systems are used in healthcare education, but their performance on specialty-level restorative dentistry questions remains unclear. This study aimed to compare the performance of six AI systems on Restorative Dentistry questions from the ..."
+    "date": "2026-Oct",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235374/",
+    "summary": "Large language models are increasingly used as learning and question-answering tools in health professions education. However, their reliability in dental multiple-choice assessments may depend not only on overall accuracy but also on disciplinary context and the structural validity of the questions..."
   },
   {
     "id": 4,
     "category": "paper",
     "tag": "학술논문",
-    "title": "Performance of AI chatbots in root resorption-related questions: Effects of model, language, and question type.",
-    "source": "Digital health",
-    "date": "2026-03",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43217220/",
-    "summary": "Large language models (LLMs) are increasingly used in healthcare education and clinical practice; however, their performance in endodontics across different languages and question formats remains unclear. This study aimed to compare the accuracy and response consistency of five LLM-based chatbots in..."
+    "title": "Knowledge, Attitudes, and Practices Regarding Artificial Intelligence Among Healthcare Professionals at a North Indian Tertiary Care Teaching Hospital: A Cross-Sectional Survey.",
+    "source": "Cureus",
+    "date": "2026-Nov",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214470/",
+    "summary": "Artificial intelligence (AI) is increasingly being incorporated into clinical care, medical research, and health professions education. Acceptance by practicing clinicians and trainees is a prerequisite for its safe and effective adoption, yet data from Indian teaching hospitals remain limited. This..."
   },
   {
     "id": 5,
-    "category": "university",
-    "tag": "대학교육 혁신",
+    "category": "policy",
+    "tag": "정책·기관",
     "title": "제목 없음",
     "source": "Google Alerts",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "url": "",
     "summary": ""
   }
