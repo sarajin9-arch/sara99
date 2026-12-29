@@ -3,20 +3,50 @@
     "id": 1,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Artificial Intelligence Integration in Nursing Education: Perceived Barriers Among Nurse Educators and Nursing Students at a Public Nursing Higher Education Institution in Gauteng, South Africa.",
-    "source": "Nursing reports (Pavia, Italy)",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43239243/",
-    "summary": ""
+    "title": "Latent profiles of learning engagement among nursing students in AI-integrated classrooms: a person-centered analysis of associated factors and learning styles.",
+    "source": "Frontiers in psychology",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43249773/",
+    "summary": "To identify latent profiles of learning engagement among undergraduate nursing students in artificial intelligence (AI)-integrated nursing education and examine associated factors and learning style differences...."
   },
   {
     "id": 2,
     "category": "nursing",
     "tag": "간호교육 AI",
-    "title": "Measuring Therapeutic Communication in Undergraduate Nursing Students: A Scoping Review of Assessment Instruments.",
-    "source": "Nurse educator",
-    "date": "2026-Dec",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43237384/",
-    "summary": "Therapeutic communication (TC) is essential to patient-centered nursing care, yet methods used to assess TC competency in undergraduate nursing students remain inconsistent and often subjective...."
+    "title": "Critical appraisal in nurses' artificial intelligence literacy: a descriptive qualitative study of the meaning and components.",
+    "source": "Frontiers in medicine",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43247755/",
+    "summary": "Nurses increasingly interact with artificial intelligence (AI) technologies in daily practice, yet the meaning and components of AI literacy in nursing remain insufficiently examined from the perspective of practitioners. This study aimed to explore the meaning and components of nurses' AI literacy...."
+  },
+  {
+    "id": 3,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "AI-Enhanced Virtual Simulation as an Adjunct to Skills Laboratory and Clinical Training in Radiography Education: A Commentary from Somalia and Other Resource-Constrained Settin.",
+    "source": "Advances in medical education and practice",
+    "date": "2026-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829668/",
+    "summary": "Radiography education requires repeated practice in positioning, exposure selection, image evaluation, communication, and radiation protection. Virtual simulation can provide safe rehearsal before clinical exposure, but virtual reality, conventional digital simulation, and artificial intelligence (A..."
+  },
+  {
+    "id": 4,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "Innovations in dementia education in health sciences: curriculum design and partnerships across three countries.",
+    "source": "Gerontology & geriatrics education",
+    "date": "2026-Aug",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42661145/",
+    "summary": "As dementia prevalence rises globally, health sciences education must evolve to prepare future professionals across disciplines to provide person-centered care. This brief report provides a descriptive summary of dementia education initiatives presented during a 2025 Universitas 21 Health Sciences G..."
+  },
+  {
+    "id": 5,
+    "category": "university",
+    "tag": "대학교육 혁신",
+    "title": "제목 없음",
+    "source": "Google Alerts",
+    "date": "2026-12-29",
+    "url": "",
+    "summary": ""
   }
 ]
